@@ -227,3 +227,12 @@ sourceText.addEventListener("input", function () {
     document.getElementById("characterCount").textContent =
         sourceText.value.length + " / 5,000";
 });
+
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+        navigator.serviceWorker.register("/service-worker.js")
+            .catch(function (error) {
+                console.error("Service Worker registration failed:", error);
+            });
+    });
+}

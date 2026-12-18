@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Lingua Translator",
+  "short_name": "Lingua",
+  "description": "Translate languages easily with Lingua.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f8fa",
+  "theme_color": "#315fce",
+  "icons": [
+    {
+      "src": "/images/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
